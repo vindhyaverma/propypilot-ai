@@ -222,4 +222,6 @@ For production, use Postgres instead of SQLite and set all secrets in the hostin
 
 ## Author
 
+Vindhya Verma
+
 Built as a portfolio-grade AI engineering project for real estate automation.
